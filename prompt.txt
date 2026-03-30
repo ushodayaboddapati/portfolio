@@ -1,0 +1,283 @@
+Kiro Prompt – Full-Stack Portfolio for Ushodaya Boddapati
+Project Overview
+Build a modern, professional, single-page portfolio website for Ushodaya Boddapati, a Full-Stack Developer specializing in AI-driven applications. The portfolio should reflect a dark technical aesthetic with smooth animations, clean UI, and a developer-grade professional layout.
+
+Tech Stack
+
+Framework: React.js (with functional components and hooks)
+Styling: Tailwind CSS
+Animations: Framer Motion (scroll-triggered animations) + Typed.js or react-typed (typing animation in hero)
+Icons: React Icons or Lucide React
+Routing: React Router DOM (for smooth section navigation)
+Deployment-ready: Vite as the build tool
+
+
+Design System
+
+Theme: Dark mode only
+Background: #0a0a0f (near-black)
+Surface / Cards: #111827 with subtle #1f2937 borders
+Primary Accent: Cyan / Electric Blue — #06b6d4 (Tailwind cyan-400)
+Secondary Accent: Purple — #7c3aed (Tailwind violet-600)
+Text Primary: #f1f5f9
+Text Secondary / Muted: #94a3b8
+Font: Inter (sans-serif) for body; JetBrains Mono or Fira Code for code-style elements and skill tags
+Border radius: Rounded corners (rounded-xl or rounded-2xl) on cards
+Glassmorphism effect on cards: bg-white/5 backdrop-blur border border-white/10
+
+
+Sections (in order)
+1. Navbar
+
+Fixed top navbar with blur background (backdrop-blur-md bg-black/40)
+Logo: <Ushodaya /> styled as a code tag in cyan
+Navigation links: Home, About, Skills, Experience, Projects, Achievements, Education, Contact
+Smooth scroll to sections on click
+Active link highlight in cyan
+Mobile hamburger menu with animated drawer
+
+
+2. Hero Section
+
+Full-viewport height
+Left side:
+
+Greeting: "Hi, I'm"
+Name: Ushodaya Boddapati in large bold white text
+Typing animation cycling through:
+
+"Full-Stack Developer"
+"AI & ML Enthusiast"
+"Problem Solver"
+"Java & Python Developer"
+
+
+Tagline below: "Building AI-driven scalable applications and solving real-world problems through full-stack development"
+Two CTA buttons:
+
+View My Work → scrolls to Projects (cyan filled)
+Download Resume → placeholder PDF download link (outlined)
+
+
+Social icons row: GitHub, LinkedIn, Email (icon buttons)
+
+
+Right side:
+
+Animated developer illustration or a glowing circular avatar placeholder with cyan ring border
+Subtle floating/pulse animation
+
+
+Background: Subtle animated gradient or particle dots effect using CSS/canvas
+Fade-in + slide-up animation on load using Framer Motion
+
+
+3. About Me
+
+Two-column layout (text left, visual right)
+Heading: About Me with cyan underline accent
+Bio text:
+
+"I'm Ushodaya Boddapati, a Computer Science Engineering student at Shri Vishnu Engineering College for Women (2022–2026) with a CGPA of 8.88. I'm passionate about building AI-driven, scalable full-stack applications that solve real-world problems. I love working across the entire stack — from crafting clean UIs to designing robust backend architectures."
+
+
+Quick stats row (animated counters):
+
+4+ Projects Built
+2+ Internships / Experiences
+6+ Certifications
+8.88 CGPA
+
+
+Scroll-triggered fade-in animation
+
+
+4. Skills
+
+Heading: Skills & Technologies
+Organized into categories with animated skill tags / badges:
+Languages:
+Python, Java, JavaScript, SQL, HTML, CSS
+Frontend:
+React.js, Tailwind CSS, HTML5, CSS3
+Backend:
+Node.js, Express.js, Spring Boot, Flask, FastAPI
+Databases:
+MongoDB, MySQL, SQLite
+Tools & Platforms:
+Git, GitHub, REST APIs, Spotify API, Adzuna API
+AI / ML:
+Machine Learning, Scikit-learn, Python ML libraries
+Each skill shown as a pill badge with icon (where available), glowing cyan border on hover
+Skill categories as labeled sections with subtle dividers
+Stagger animation on scroll (each badge appears one after the other)
+
+
+5. Experience
+
+Heading: Experience
+Timeline-style vertical layout
+Infosys Springboard Virtual Internship
+Full Stack Java Intern
+Duration: [Add your actual duration]
+
+Developed a Coffee Ordering and Management System using Spring Boot (backend) and React.js (frontend)
+Implemented user authentication and role-based access control
+Built admin and customer dashboards with order tracking features
+Designed order management workflows with real-time status updates
+
+
+Timeline line in cyan with glowing dot at each milestone
+Scroll-triggered slide-in from left animation
+
+
+6. Projects
+
+Heading: Projects
+Grid layout: 2 columns on desktop, 1 on mobile
+Each project is a glassmorphism card with:
+
+Project title (bold, white)
+Short description
+Tech stack as colored badges
+GitHub icon button (links to GitHub profile for now)
+Optional: Live Demo button if applicable
+Hover: card lifts with cyan glow shadow
+
+
+
+Project Cards:
+
+AI Study Planner & Career Tracker (SmartPrep++)
+
+AI-based scheduling and performance analytics platform for students
+Tech: React, FastAPI, SQLite, Python, AI/ML
+Category tag: AI / Full-Stack
+
+
+Job Portal Management System
+
+Live job search platform with real-time filtering and API integration
+Tech: Flask, JavaScript, Adzuna API, HTML, CSS
+Category tag: Web App
+
+
+Web Medical Management System
+
+Appointment booking and patient dashboard management system
+Tech: React, SQL, Node.js
+Category tag: Full-Stack
+
+
+MoodTunes
+
+ML-based mood detection system with personalized music recommendations
+Tech: Python, Machine Learning, Spotify API
+Category tag: ML / AI
+
+
+
+
+Scroll-triggered stagger animation (cards pop in one by one)
+
+
+7. Achievements & Certifications
+
+Heading: Achievements & Certifications
+Two sub-sections side by side (or stacked on mobile):
+🏆 Achievements:
+
+Top 250 Scholar – Girls Wanna Code Program
+Phase 2 Qualifier – Global Gen AI Hackathon
+College-level Selection – Smart India Hackathon
+Participant – TechNova 24-hour Hackathon
+
+📜 Certifications:
+
+IBM Machine Learning with Python
+NPTEL Introduction to Machine Learning
+Oracle SQL Certified
+
+
+Each item as a card or list item with a glowing badge icon
+Trophy / certificate icons using React Icons
+Scroll-triggered fade-in with stagger
+
+
+8. Education
+
+Heading: Education
+Card layout with institution logo placeholder
+B.Tech in Computer Science and Engineering
+Shri Vishnu Engineering College for Women
+2022 – 2026
+CGPA: 8.88 / 10
+Displayed as a clean card with a graduation cap icon
+Cyan accent border on the left side of the card
+Scroll-triggered slide-up animation
+
+
+9. Contact
+
+Heading: Get In Touch
+Subtext: "I'm open to internships, collaborations, and full-time opportunities. Feel free to reach out!"
+Two-column layout:
+
+Left: Contact info cards
+
+📧 Email: ushodayaboddapati2004@gmail.com
+💼 LinkedIn: linkedin.com/in/ushodayaboddapati
+🐙 GitHub: github.com/ushodayaboddapati
+
+
+Right: Simple contact form
+
+Fields: Name, Email, Message
+Submit button (styled in cyan)
+Note: Wire up with EmailJS or leave as UI placeholder
+
+
+
+
+Scroll-triggered fade-in
+
+
+10. Footer
+
+Minimal dark footer
+Text: © 2025 Ushodaya Boddapati. Built with React & Tailwind CSS.
+Social icons: GitHub, LinkedIn, Email
+Centered layout
+
+
+Animation Specifications
+ElementAnimationHero textFade-in + slide-up on load (Framer Motion)Hero typingCycling typed text (react-typed)Section headingsFade-in on scrollSkill badgesStagger pop-in on scrollProject cardsStagger fade-up on scrollTimeline itemsSlide-in from left on scrollAchievement itemsStagger fade-in on scrollStats countersCount-up animation on scroll
+
+File Structure
+src/
+├── components/
+│   ├── Navbar.jsx
+│   ├── Hero.jsx
+│   ├── About.jsx
+│   ├── Skills.jsx
+│   ├── Experience.jsx
+│   ├── Projects.jsx
+│   ├── Achievements.jsx
+│   ├── Education.jsx
+│   ├── Contact.jsx
+│   └── Footer.jsx
+├── App.jsx
+├── main.jsx
+└── index.css
+
+Additional Instructions for Kiro
+
+Use Framer Motion motion.div with whileInView and viewport={{ once: true }} for all scroll animations
+Use react-typed or @typewriting-effect/react for the hero typing animation
+All components should be fully responsive (mobile-first with Tailwind breakpoints)
+Use React Router hash links or smooth scroll behavior via scroll-behavior: smooth in CSS
+Keep all color values consistent with the design system above
+Prefer Tailwind utility classes over custom CSS
+Add subtle hover:scale-105 transition-transform on interactive cards and buttons
+Navbar should hide/show on scroll (hide on scroll down, show on scroll up) — implement with a scroll event listener
+Add a scroll-to-top floating button (cyan, bottom-right corner) that appears after scrolling past the hero
